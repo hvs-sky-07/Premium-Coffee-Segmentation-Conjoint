@@ -2,7 +2,7 @@
 
 A data-driven launch plan for a UK grocery retailer's premium own-brand coffee, combining customer segmentation, conjoint analysis and perceptual mapping in R and Power BI.
 
-![Power BI segmentation dashboard](images/powerbi_segmentation_dashboard.png)
+![Power BI segmentation dashboard](powerbi_segmentation_dashboard.png)
 
 ## Results at a glance
 
@@ -20,7 +20,17 @@ The retailer wants to launch a premium private-label coffee. Which customers sho
 
 ## Data
 
-Five datasets provided for the module: about 5,000 retail transactions, prospect customer profiles, a conjoint survey (200 respondents rating 16 product profiles), product profiles, and brand perception scores. The data is not included; see [`data/README.md`](data/README.md).
+Five datasets were provided for the module and are not included in this repository:
+
+| File | Contents |
+|---|---|
+| `Retail transaction data.csv` | Grocery transactions with customer demographics (about 5,000 rows) |
+| `Prospect customers info.csv` | Demographics of prospective customers |
+| `Conjoint survey results-1.csv` | Ratings of 16 coffee product profiles by 200 respondents |
+| `Product profiles.csv` | Attribute levels for the 16 conjoint profiles |
+| `Product attributes information.csv` | Perceptual scores for competing coffee brands |
+
+Place the files in a `data/` folder and run `coffee_segmentation_conjoint.R` from the repository root.
 
 ## Approach
 
@@ -32,7 +42,7 @@ Five datasets provided for the module: about 5,000 retail transactions, prospect
 
 ## Key findings
 
-![Top conjoint product profiles](images/top_conjoint_profiles.png)
+![Top conjoint product profiles](top_conjoint_profiles.png)
 
 - **Active Core Shoppers** are the best target: the most recent, most frequent and highest-spending segment, with the highest coffee purchase rate.
 - **Format and price** account for three-quarters of purchase decisions, so the product decision matters more than branding.
@@ -46,21 +56,20 @@ R · tidyverse · cluster · factoextra · ggplot2 · ggrepel · Power BI
 ## Repository structure
 
 ```
-├── R/coffee_segmentation_conjoint.R   # cleaning, RFM, k-means, conjoint, positioning, 4P
-├── data/README.md                     # description of the five datasets
-├── report/                            # full written report (PDF)
-└── images/                            # figures used in this README
+├── coffee_segmentation_conjoint.R
+├── Premium_Private_Label_Coffee_Strategy.pdf  # full written report
+└── *.png  # figures used in this README
 ```
 
 ## How to run
 
-1. Place the five data files in `data/` (see [`data/README.md`](data/README.md)).
+1. Place the five data files in a `data/` folder (see the Data section).
 2. Install the packages listed at the top of the script.
-3. Run `R/coffee_segmentation_conjoint.R` from the repository root.
+3. Run `coffee_segmentation_conjoint.R` from the repository root.
 
 ## Report
 
-The full report, including the literature review, segment profiles and 4P recommendations, is in [`report/`](report/Premium_Private_Label_Coffee_Strategy.pdf).
+The full report, including the literature review, segment profiles and 4P recommendations, is in [Premium_Private_Label_Coffee_Strategy.pdf](Premium_Private_Label_Coffee_Strategy.pdf).
 
 ---
 
